@@ -1,0 +1,29 @@
+# Xgo Meal Budget Planner v1000.0
+
+Meal + grocery budget planner: weekly budget, people eating, meals by day with estimated costs, grocery list with quantity × price, planned spend / left / per-person totals. Export/import JSON.
+
+## How to use — step by step
+1. Open `index.html` (preview link first — nothing goes live until moelzy approves).
+2. Set weekly budget and people in Budget.
+3. Add meals and groceries with your own prices.
+4. Watch Home for planned spend and what is left; export a backup in Data.
+
+## Honest limits
+- Manual prices only: no live supermarket prices, no ordering, no nutrition or financial advice.
+- Totals are estimates from the numbers you enter.
+- Single-file app, works offline, phone-first, left scrolling icon rail.
+- No cloud, no account, no tracking in this page. Data stays in localStorage on this device/browser; clearing browser data can delete it, so export a backup.
+- Preview before going live: moelzy checks the local `index.html` link first; nothing is published until he approves.
+
+## Price
+Suggested US$19. By Joel Garland / Xgo.
+
+## Permission to code
+Ask first: open an issue, pull request only, at least one approval from moelzy, moelzy merges himself. All Rights Reserved.
+
+## Tests
+Run `node test.js`.
+
+## Style + picture guide
+- Big transparent 3D realistic icon (`icon.webp`, AI-generated illustration) behind the title writing, spacey 3D icon buttons, smaller clearer font.
+- Labelled SVG picture diagram in Guide/Help: Set budget → Plan meals → Build shop list → Track spend.
